@@ -1,0 +1,82 @@
+{
+  "server": {
+    "name": "Frankfurt RP | VC🎙🇩🇪",
+    "id": "1509593250359541770",
+    "code": "jwpez35d",
+    "invite": "https://discord.gg/ff-rp",
+    "founded": "26. Mai 2026",
+    "members": 1532,
+    "online": 323,
+    "icon": "https://cdn.discordapp.com/icons/1509593250359541770/a_fc2a82fc11791a9ca6f925e3788025cc.gif?size=256",
+    "banner": "https://cdn.discordapp.com/banners/1509593250359541770/a_52a791d759156ef11ced82c690d0c6b3.gif?size=1024",
+    "live": true
+  },
+
+  "theme": {
+    "autoColor": true,
+    "accent": "#7C5CFF",
+    "accent2": "#B47CFF",
+    "bg": "#0B0B10",
+    "card": "#14141C",
+    "text": "#EDEDF2",
+    "muted": "#8C8CA1"
+  },
+
+  "people": [
+    { "name": "Ben", "role": "-", "id": "", "text": "." },
+    { "name": "Paschi", "role": "-", "id": "", "text": "." },
+    { "name": "Tim", "role": "-", "id": "", "text": "." },
+    { "name": "Luca", "role": "-", "id": "", "text": "." }
+  ],
+
+  "team": {
+    "comingSoon": false,
+    "hideEmpty": true,
+    "showAvatars": true,
+    "refreshSeconds": 30,
+    "ranks": [
+      { "id": "1528714412347752538", "name": "Founder" },
+      { "id": "1520067687210815599", "name": "Inhaber" },
+      { "id": "1520067688485880001", "name": "Owner" },
+      { "id": "1520067693418516540", "name": "Stv. Owner" },
+      { "id": "1531374240681427144", "name": "Gesamtleitung" },
+      { "id": "1531652602830258297", "name": "Stv. Gesamtleitung" },
+      { "id": "1520067696543273160", "name": "Direktor" },
+      { "id": "1520846585209290752", "name": "Stv. Direktor" },
+      { "id": "1520067697457762404", "name": "Serverleitung" },
+      { "id": "1520067699219239055", "name": "Stv. Serverleitung / Projektleitung" },
+      { "id": "1520067700645171260", "name": "Stv. Projektleitung" },
+      { "id": "1532053566389227683", "name": "Verwaltung" },
+      { "id": "1532054725275418705", "name": "Stv. Verwaltung" },
+      { "id": "1532052870340415558", "name": "Leitender Manager" },
+      { "id": "1520067702016839781", "name": "Manager" },
+      { "id": "1520067703560208474", "name": "Stv. Manager" },
+      { "id": "1520067712167055461", "name": "Head Teamleitung" },
+      { "id": "1520067713450381312", "name": "Teamleitung" },
+      { "id": "1520067714196967627", "name": "Stv. Teamleitung" },
+      { "id": "1530702428524122152", "name": "Ausbilderleitung" },
+      { "id": "1520067722942222446", "name": "Ausbilder" },
+      { "id": "1520067720664584263", "name": "Eventleitung" },
+      { "id": "1520067721671344301", "name": "Event Manager" },
+      { "id": "1520067723894198323", "name": "Fraktions Leitung" },
+      { "id": "1523809686481014844", "name": "Fraktions Verwaltung" },
+      { "id": "1520845197569953995", "name": "Lead Admin" },
+      { "id": "1520067729422548992", "name": "Head Admin" },
+      { "id": "1520847783555235850", "name": "Super Admin" },
+      { "id": "1520067730529849426", "name": "Sr. Admin" },
+      { "id": "1520067731804782732", "name": "Admin" },
+      { "id": "1520067732794507406", "name": "Jr. Admin" },
+      { "id": "1520845780876005528", "name": "Lead Mod" },
+      { "id": "1520067734845784209", "name": "Head Mod" },
+      { "id": "1520067736334500050", "name": "Sr. Moderator" },
+      { "id": "1520067737664356473", "name": "Moderator" },
+      { "id": "1520067738650017873", "name": "Jr. Moderator" },
+      { "id": "1521600785597726951", "name": "Test Mod" },
+      { "id": "1520845203265814711", "name": "Lead Supporter" },
+      { "id": "1520067740738785471", "name": "Head Supporter" },
+      { "id": "1520067741996941333", "name": "Sr. Supporter" },
+      { "id": "1520067743108436038", "name": "Supporter" },
+      { "id": "1520067744807129119", "name": "Test Supporter" }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+# Es wird nur der Ordner public/ veroeffentlicht.
+# .env, server.js und update-team.js liegen darueber und landen nie im Netz.
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# Live-Teamliste. Der Bot-Token liegt in den Netlify Environment Variables,
+# nicht im Browser.
+[[redirects]]
+  from = "/api/team"
+  to = "/.netlify/functions/team"
+  status = 200
+
+# config.json und team.json immer frisch laden, damit Aenderungen sofort sichtbar sind.
+[[headers]]
+  for = "/*.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"

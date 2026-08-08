@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Icons -->
+<svg style="display:none">
+  <symbol id="i-server" viewBox="0 0 24 24">
+    <rect x="3" y="4" width="18" height="7" rx="2"/>
+    <rect x="3" y="13" width="18" height="7" rx="2"/>
+    <circle cx="7" cy="7.5" r="1"/><circle cx="7" cy="16.5" r="1"/>
+  </symbol>
+  <symbol id="i-key" viewBox="0 0 24 24">
+    <circle cx="8" cy="12" r="4"/><path d="M12 12h9M18 12v4M15 12v3"/>
+  </symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>
+  </symbol>
+  <symbol id="i-users" viewBox="0 0 24 24">
+    <path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3.5"/>
+    <path d="M22 20v-2a4 4 0 0 0-3-3.8M16.5 3.7a4 4 0 0 1 0 6.6"/>
+  </symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24">
+    <path d="M2 12h4l3-8 6 16 3-8h4"/>
+  </symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24">
+    <path d="M10 3 8 21M16 3l-2 18M3.5 8.5h17M3 15.5h17"/>
+  </symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24">
+    <path d="M3 18h18M4 8l4.5 4L12 5l3.5 7L20 8l-1.5 8h-13L4 8Z"/>
+  </symbol>
+  <symbol id="i-team" viewBox="0 0 24 24">
+    <circle cx="12" cy="7" r="3.2"/><circle cx="5" cy="16" r="2.6"/><circle cx="19" cy="16" r="2.6"/>
+    <path d="M12 10.2v3.3M9.5 14 7 14.8M14.5 14l2.5.8"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l3.5 2"/>
+  </symbol>
+  <symbol id="i-link" viewBox="0 0 24 24">
+    <path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5"/>
+    <path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5"/>
+  </symbol>
+  <symbol id="i-dot" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="3.5"/>
+  </symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24">
+    <path d="M20 11a8 8 0 0 0-14-4.5L3 9M4 13a8 8 0 0 0 14 4.5l3-2.5"/>
+    <path d="M3 4.5V9h4.5M21 19.5V15h-4.5"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+
+  <div class="banner" id="banner"></div>
+
+  <header>
+    <div class="logo" id="logo">
+      <svg class="ico"><use href="#i-server"/></svg>
+      <img id="logoImg" alt="" hidden>
+    </div>
+    <div>
+      <h1 id="srvName">—</h1>
+      <div class="sub"><svg class="ico"><use href="#i-hash"/></svg><span id="srvId">—</span></div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <div class="label"><svg class="ico"><use href="#i-key"/></svg>Server Code</div>
+      <div class="value mono" id="srvCode">—</div>
+    </div>
+    <div class="card">
+      <div class="label"><svg class="ico"><use href="#i-cal"/></svg>Gegründet</div>
+      <div class="value" id="srvFounded">—</div>
+    </div>
+    <div class="card">
+      <div class="label"><svg class="ico"><use href="#i-users"/></svg>Mitglieder</div>
+      <div class="value" id="srvMembers">—</div>
+    </div>
+    <div class="card">
+      <div class="label"><svg class="ico"><use href="#i-pulse"/></svg>Online</div>
+      <div class="value" id="srvOnline">—</div>
+    </div>
+  </div>
+
+  <section>
+    <h2><svg class="ico"><use href="#i-crown"/></svg>Inhaber</h2>
+    <div class="people" id="people"></div>
+  </section>
+
+  <section>
+    <h2>
+      <svg class="ico"><use href="#i-team"/></svg>Teamliste
+      <button class="reload" id="reload" type="button" title="Teamliste neu laden">
+        <svg class="ico"><use href="#i-refresh"/></svg><span id="stamp"></span>
+      </button>
+    </h2>
+    <div id="team"></div>
+  </section>
+
+  <section>
+    <a class="btn" id="inviteBtn" href="#" target="_blank" rel="noopener">
+      <svg class="ico"><use href="#i-link"/></svg>Zum Server
+    </a>
+  </section>
+
+  <footer id="foot">—</footer>
+
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const API = "https://discord.com/api/v10";
+
+const icon = (id, cls = "ico") => `<svg class="${cls}"><use href="#${id}"/></svg>`;
+const initials = (name) => name.trim().slice(0, 2).toUpperCase();
+const num = (n) => Number(n).toLocaleString("de-DE");
+
+/* Discord-Namen koennen alles enthalten - vor dem Einsetzen ins HTML entschaerfen. */
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+/* ---------- Theme ---------- */
+
+function setVars(vars) {
+  for (const [k, v] of Object.entries(vars)) {
+    if (v) document.documentElement.style.setProperty(k, v);
+  }
+}
+
+function applyTheme(t = {}) {
+  setVars({
+    "--accent": t.accent,
+    "--accent2": t.accent2,
+    "--bg": t.bg,
+    "--card": t.card,
+    "--text": t.text,
+    "--muted": t.muted,
+  });
+}
+
+function rgbToHsl(r, g, b) {
+  r /= 255; g /= 255; b /= 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b);
+  const l = (max + min) / 2;
+  const d = max - min;
+  if (!d) return [0, 0, l * 100];
+  const s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+  let h;
+  if (max === r) h = ((g - b) / d + (g < b ? 6 : 0));
+  else if (max === g) h = (b - r) / d + 2;
+  else h = (r - g) / d + 4;
+  return [h * 60, s * 100, l * 100];
+}
+
+/* Kräftigste Farbe aus dem Server-Profilbild ziehen. */
+function pickColor(img) {
+  const n = 40;
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = n;
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0, n, n);
+
+  let data;
+  try {
+    data = ctx.getImageData(0, 0, n, n).data;
+  } catch {
+    return null; // Canvas getaintet
+  }
+
+  const buckets = new Map();
+  for (let i = 0; i < data.length; i += 4) {
+    const [r, g, b, a] = [data[i], data[i + 1], data[i + 2], data[i + 3]];
+    if (a < 128) continue;
+
+    const max = Math.max(r, g, b), min = Math.min(r, g, b);
+    const sat = max ? (max - min) / max : 0;
+    const lum = (max + min) / 2;
+    if (sat < 0.18 || lum < 28 || lum > 232) continue; // Grau/Schwarz/Weiß raus
+
+    const key = `${r >> 4},${g >> 4},${b >> 4}`;
+    const bucket = buckets.get(key) || { w: 0, r: 0, g: 0, b: 0 };
+    const weight = 1 + sat * 2;
+    bucket.w += weight;
+    bucket.r += r * weight;
+    bucket.g += g * weight;
+    bucket.b += b * weight;
+    buckets.set(key, bucket);
+  }
+
+  let best = null;
+  for (const bucket of buckets.values()) {
+    if (!best || bucket.w > best.w) best = bucket;
+  }
+  if (!best) return null;
+
+  let [h, s, l] = rgbToHsl(best.r / best.w, best.g / best.w, best.b / best.w);
+  s = Math.min(100, Math.max(55, s));
+  l = Math.min(68, Math.max(56, l));
+
+  return {
+    accent: `hsl(${h.toFixed(0)} ${s.toFixed(0)}% ${l.toFixed(0)}%)`,
+    accent2: `hsl(${(h + 14).toFixed(0)} ${Math.min(100, s + 6).toFixed(0)}% ${(l + 13).toFixed(0)}%)`,
+  };
+}
+
+function loadIcon(url, autoColor) {
+  const img = $("logoImg");
+  img.crossOrigin = "anonymous";
+  img.onload = () => {
+    $("logo").classList.add("has-img");
+    img.hidden = false;
+    if (autoColor) {
+      const colors = pickColor(img);
+      if (colors) setVars({ "--accent": colors.accent, "--accent2": colors.accent2 });
+    }
+  };
+  img.src = url;
+}
+
+/* ---------- Discord ---------- */
+
+async function getJson(url) {
+  try {
+    const res = await fetch(url);
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+/*
+ * Live-Daten zur Server-ID. Discord gibt an eine Website nur zwei Wege frei:
+ *   1. Widget (braucht nur die ID, muss in den Servereinstellungen an sein)
+ *   2. Invite-Code (?with_counts=true) -> Name, Icon, Mitglieder
+ * Der Invite aus dem Widget wird als Fallback genutzt, falls kein Code gesetzt ist.
+ */
+async function fetchGuild(id, code) {
+  const out = {};
+
+  const widget = await getJson(`${API}/guilds/${id}/widget.json`);
+  if (widget) {
+    out.name = widget.name;
+    out.online = widget.presence_count;
+    if (widget.instant_invite) out.invite = widget.instant_invite;
+  }
+
+  const inviteCode = code || (out.invite || "").split("/").filter(Boolean).pop();
+  if (inviteCode) {
+    const invite = await getJson(`${API}/invites/${inviteCode}?with_counts=true`);
+    if (invite && invite.guild) {
+      out.name = invite.guild.name || out.name;
+      out.members = invite.approximate_member_count ?? out.members;
+      out.online = invite.approximate_presence_count ?? out.online;
+      out.invite = `https://discord.gg/${inviteCode}`;
+
+      const cdn = (kind, hash, size) =>
+        `https://cdn.discordapp.com/${kind}/${invite.guild.id}/${hash}.${hash.startsWith("a_") ? "gif" : "png"}?size=${size}`;
+
+      if (invite.guild.icon) out.icon = cdn("icons", invite.guild.icon, 256);
+      if (invite.guild.banner) out.banner = cdn("banners", invite.guild.banner, 1024);
+    }
+  }
+
+  return out;
+}
+
+/* ---------- Render ---------- */
+
+function renderPeople(people = []) {
+  $("people").innerHTML = people.map((p) => `
+    <div class="person">
+      <div class="top">
+        <div class="avatar">${esc(initials(p.name))}</div>
+        <div>
+          <div class="name">${esc(p.name)}</div>
+          <span class="role">${icon("i-crown")}${esc(p.role)}</span>
+        </div>
+      </div>
+      <p>${esc(p.text)}</p>
+    </div>
+  `).join("");
+}
+
+function comingSoon() {
+  return `
+    <div class="soon">
+      ${icon("i-clock")}
+      <div class="big">Coming Soon</div>
+      <div class="small">Die Teamliste folgt in Kürze.</div>
+    </div>`;
+}
+
+function memberChip(m, showAvatars) {
+  const pic = showAvatars && m.avatar
+    ? `<img class="pfp" src="${esc(m.avatar)}" alt="" loading="lazy">`
+    : icon("i-dot");
+  return `<span class="chip">${pic}${esc(m.name)}</span>`;
+}
+
+function renderTeam(team = {}) {
+  if (team.comingSoon) {
+    $("team").innerHTML = comingSoon();
+    return;
+  }
+
+  const showAvatars = team.showAvatars !== false;
+  let ranks = team.ranks || [];
+  if (team.hideEmpty) ranks = ranks.filter((r) => (r.members || []).length);
+
+  if (!ranks.length) {
+    $("team").innerHTML = comingSoon();
+    return;
+  }
+
+  $("team").innerHTML = ranks.map((r) => {
+    const color = r.color || "var(--accent)";
+    const members = (r.members || []).filter((m) => m.name);
+    return `
+      <div class="rank" style="--rank:${color}">
+        <div class="head">
+          <span class="dot"></span>
+          <span class="rank-name">${esc(r.name)}</span>
+          <span class="count">${members.length}</span>
+        </div>
+        <div class="list">
+          ${members.map((m) => memberChip(m, showAvatars)).join("") || `<span class="chip empty">Coming Soon</span>`}
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function renderServer(s) {
+  document.title = s.name || "Server";
+  $("srvName").textContent = s.name || "Server";
+  $("srvId").textContent = s.id || "—";
+  $("srvCode").textContent = s.code || "—";
+  $("srvFounded").textContent = s.founded || "—";
+  $("srvMembers").textContent = s.members != null && s.members !== "" ? num(s.members) : "—";
+  $("srvOnline").textContent = s.online != null && s.online !== "" ? num(s.online) : "—";
+  $("inviteBtn").href = s.invite || (s.code ? `https://discord.gg/${s.code}` : "#");
+  $("foot").textContent = `${s.name || "Server"} · seit ${s.founded || "—"}`;
+
+  if (s.banner) {
+    $("banner").style.backgroundImage = `url("${s.banner}")`;
+    $("banner").classList.add("on");
+  }
+}
+
+/* ---------- Start ---------- */
+
+/* ---------- Teamliste laden ---------- */
+
+/*
+ * Rollennamen, Farben und Profilbilder gibt Discord nur mit Bot-Token raus, und der
+ * darf nicht in den Browser. Zwei Wege, in dieser Reihenfolge:
+ *   1. /api/team - Netlify Function, holt die Daten live mit dem Token aus der Umgebung
+ *   2. team.json - von update-team.js lokal erzeugt, fuer Hosting ohne Functions
+ */
+async function loadTeamData(cfgTeam) {
+  const ids = (cfgTeam.ranks || []).map((r) => r.id).filter(Boolean);
+
+  if (ids.length) {
+    try {
+      const res = await fetch("/api/team", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ranks: ids }),
+      });
+      if (res.ok) return await res.json();
+    } catch {
+      /* Kein Function-Host - unten weiter mit der Datei. */
+    }
+  }
+
+  return await getJson("team.json?t=" + Date.now());
+}
+
+/* Rollennamen aus der config.json einsetzen, wo Discord keinen geliefert hat. */
+function mergeRanks(cfgTeam, live) {
+  const labels = new Map((cfgTeam.ranks || []).map((r) => [r.id, r.name]));
+  return live.map((r) => ({ ...r, name: r.name || labels.get(r.id) || r.id }));
+}
+
+function setStamp(iso) {
+  if (!iso) return;
+  const t = new Date(iso);
+  $("stamp").textContent = t.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+}
+
+async function refreshTeam(cfgTeam, { spin = false } = {}) {
+  const button = $("reload");
+  if (spin) button.classList.add("spin");
+
+  try {
+    const data = await loadTeamData(cfgTeam);
+    if (data?.ranks) {
+      renderTeam({ ...cfgTeam, ranks: mergeRanks(cfgTeam, data.ranks) });
+      setStamp(data.updated);
+    } else {
+      renderTeam(cfgTeam);
+    }
+  } finally {
+    setTimeout(() => button.classList.remove("spin"), 400);
+  }
+}
+
+/* ---------- Start ---------- */
+
+async function main() {
+  const cfg = await getJson("config.json?t=" + Date.now()) || {};
+  const s = { ...cfg.server };
+  const theme = cfg.theme || {};
+  const cfgTeam = cfg.team || {};
+
+  applyTheme(theme);
+  renderServer(s);
+  renderPeople(cfg.people);
+  renderTeam(cfgTeam);
+
+  if (s.icon) loadIcon(s.icon, theme.autoColor);
+
+  await refreshTeam(cfgTeam);
+
+  $("reload").onclick = () => {
+    refreshTeam(cfgTeam, { spin: true });
+    if (s.live && s.id) refreshServer(s, theme);
+  };
+
+  const every = Number(cfgTeam.refreshSeconds) || 0;
+  if (every > 0) {
+    setInterval(() => {
+      if (document.hidden) return; // im Hintergrund nicht pollen
+      refreshTeam(cfgTeam);
+      if (s.live && s.id) refreshServer(s, theme);
+    }, Math.max(10, every) * 1000);
+  }
+
+  if (s.live && s.id) await refreshServer(s, theme);
+}
+
+async function refreshServer(s, theme) {
+  const inviteCode = (s.invite || "").split("/").filter(Boolean).pop() || s.code;
+  const live = await fetchGuild(s.id, inviteCode);
+  if (!Object.keys(live).length) return;
+
+  renderServer({ ...s, ...live, code: s.code, founded: s.founded, id: s.id });
+  if (live.icon) loadIcon(live.icon, theme.autoColor);
+}
+
+main();
+</script>
+</body>
+</html>

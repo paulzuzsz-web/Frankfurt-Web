@@ -1,0 +1,703 @@
+{
+  "updated": "2026-08-08T23:16:40.740Z",
+  "ranks": [
+    {
+      "id": "1528714412347752538",
+      "name": "<< [ 👑 ] FFRP ✘ Founder  >>",
+      "color": "#ff5dd6",
+      "position": 151,
+      "members": [
+        {
+          "id": "1171181550998671450",
+          "name": "FFRP ✘ Founder ✘  sxrens",
+          "avatar": "https://cdn.discordapp.com/avatars/1171181550998671450/f5cdf45ed94cf2ca95ed3e7813bb66cf.png?size=128"
+        },
+        {
+          "id": "1531427531549577380",
+          "name": "FFRP ✘ Founder ✘  Tim",
+          "avatar": "https://cdn.discordapp.com/avatars/1531427531549577380/4fd75ccfb49084d18014c1a5d715bdb0.png?size=128"
+        },
+        {
+          "id": "1243513892592685119",
+          "name": "P4sch1",
+          "avatar": "https://cdn.discordapp.com/avatars/1243513892592685119/f5d264113d0d3a7841c6feea2bb79bb0.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067687210815599",
+      "name": "<< [ 👑 ] FFRP ✘ Inhaber >>",
+      "color": "#081fe7",
+      "position": 150,
+      "members": [
+        {
+          "id": "1142886329311559792",
+          "name": "FFRP ✘ Inhaber ✘   𝓑✞",
+          "avatar": "https://cdn.discordapp.com/avatars/1142886329311559792/112bfc6c07c809ac43d50dbffea14b9c.png?size=128"
+        },
+        {
+          "id": "1392804402112237660",
+          "name": "FFRP ✘ Inhaber ✘   Luca ヅ",
+          "avatar": "https://cdn.discordapp.com/guilds/1509593250359541770/users/1392804402112237660/avatars/0b1451b17612a02fab5640e35c16e2a4.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067688485880001",
+      "name": "<< [ 👑 ] FFRP ✘ Owner;in >>",
+      "color": "#310101",
+      "position": 149,
+      "members": [
+        {
+          "id": "1113191363551440896",
+          "name": "FFRP ✘ Owner ✘   Ben",
+          "avatar": "https://cdn.discordapp.com/avatars/1113191363551440896/a22c4382d7e59717415af32d7b80e750.png?size=128"
+        },
+        {
+          "id": "695197686290448465",
+          "name": "FFRP ✘ Owner ✘   𝕵𝖚𝖑𝖎𝖆𝖓𝖅𝖊𝖙𝖙",
+          "avatar": "https://cdn.discordapp.com/avatars/695197686290448465/7a1badb56d6fe50574fe8ff28f4df507.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067693418516540",
+      "name": "<< [ 👑 ] FFRP ✘ Stv. Owner:in >>",
+      "color": "#310101",
+      "position": 148,
+      "members": [
+        {
+          "id": "1392460381405839360",
+          "name": "FFRP ✘ Stv Owner ✘   EliasOG06",
+          "avatar": "https://cdn.discordapp.com/avatars/1392460381405839360/f3b3ef2674c97b5a79fb189fe04dbd8c.png?size=128"
+        },
+        {
+          "id": "1518233222163464372",
+          "name": "FFRP ✘ Stv Owner ✘   ℱ𝓁𝓊𝓂𝒷𝒶",
+          "avatar": "https://cdn.discordapp.com/avatars/1518233222163464372/a447dfca8de70cc1c5c5a2a62592b9ce.png?size=128"
+        },
+        {
+          "id": "1241044864192217230",
+          "name": "FFRP ✘ Stv Owner ✘   Tobi",
+          "avatar": "https://cdn.discordapp.com/avatars/1241044864192217230/c11d6413807e33be7b7e3561a00636b8.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1531374240681427144",
+      "name": "<< [ 👑 ] FFRP ✘ Gesamtleitung >>",
+      "color": "#9e6bff",
+      "position": 146,
+      "members": [
+        {
+          "id": "1223612289425473661",
+          "name": "FFRP ✘ Gesamt-L ✘  Charlie",
+          "avatar": "https://cdn.discordapp.com/avatars/1223612289425473661/f336753193be0aca84920ffe58436675.png?size=128"
+        },
+        {
+          "id": "1445802009344213156",
+          "name": "FFRP ✘ Gesamt-L ✘  Tobi",
+          "avatar": "https://cdn.discordapp.com/avatars/1445802009344213156/818a1660de3c487673ece2f294d90ce2.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1531652602830258297",
+      "name": "<< [ 👑 ] FFRP ✘ Gesamtleitung. stv >>",
+      "color": "#9e6bff",
+      "position": 145,
+      "members": [
+        {
+          "id": "1061718553742540902",
+          "name": "FFRP ✘ stv. Gesamt-L✘  alex",
+          "avatar": "https://cdn.discordapp.com/avatars/1061718553742540902/608059f35cdbca6d2d567fdf1a99d89c.png?size=128"
+        },
+        {
+          "id": "1331287102410850325",
+          "name": "FFRP ✘ stv. Gesamt-L✘  solace†",
+          "avatar": "https://cdn.discordapp.com/avatars/1331287102410850325/67bab2ab14bbe2291b2cc71deadda571.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067696543273160",
+      "name": "<< [ 👑 ] FFRP ✘ Direktor >>",
+      "color": "#9b8666",
+      "position": 144,
+      "members": [
+        {
+          "id": "1197159182126829699",
+          "name": "FFRP ✘ Direktor ✘   Leo",
+          "avatar": "https://cdn.discordapp.com/avatars/1197159182126829699/805d3e30254bc2161a974f8c2258f5e0.png?size=128"
+        },
+        {
+          "id": "1262114165997178932",
+          "name": "FFRP ✘ Direktor ✘   Maximale",
+          "avatar": "https://cdn.discordapp.com/avatars/1262114165997178932/3c2015a5990d0d5188d213dd230c751e.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520846585209290752",
+      "name": "<< [ 👑 ] FFRP ✘ Stv  Direktor >>",
+      "color": "#9b8666",
+      "position": 143,
+      "members": [
+        {
+          "id": "1529828459822583919",
+          "name": "FFRP ✘ Stv. Direktor  ✘ Kaffeema",
+          "avatar": "https://cdn.discordapp.com/avatars/1529828459822583919/0ab90812e40741439e3fe7bc63a6f797.png?size=128"
+        },
+        {
+          "id": "1370849944478548120",
+          "name": "FFRP ✘ Stv. Direktor  ✘ Matti",
+          "avatar": "https://cdn.discordapp.com/avatars/1370849944478548120/5b7d61f9402705434c6f5cf382dd9e9a.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067697457762404",
+      "name": "<< [ 👑 ] FFRP ✘ Serverleitung >>",
+      "color": "#d4843d",
+      "position": 142,
+      "members": [
+        {
+          "id": "1417894217090466083",
+          "name": "FFRP ✘ SL ✘   grosse",
+          "avatar": "https://cdn.discordapp.com/avatars/1417894217090466083/61925ae732f0e612a7d7e2681ff5426b.png?size=128"
+        },
+        {
+          "id": "1404846500131111003",
+          "name": "FFRP ✘ SL ✘   Paul",
+          "avatar": "https://cdn.discordapp.com/avatars/1404846500131111003/a_8bd50641dbf1b74cd9082ecc01e7aea9.gif?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067699219239055",
+      "name": "<< [ 💻 ] FFRP ✘ Projektleitung >>",
+      "color": "#ecfc46",
+      "position": 140,
+      "members": [
+        {
+          "id": "1529885721740181567",
+          "name": "FFRP ✘ PL ✘   Jannis GRRRRRRRRRR",
+          "avatar": "https://cdn.discordapp.com/avatars/1529885721740181567/8c6ba56ac415d5807c086a6c6efde361.png?size=128"
+        },
+        {
+          "id": "1489698789970284627",
+          "name": "FFRP ✘ PL ✘   Marlon",
+          "avatar": "https://cdn.discordapp.com/avatars/1489698789970284627/7aadb79b2f23cef0c6f95196db8d70ba.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067700645171260",
+      "name": "<< [ 💻 ] FFRP ✘ Stv. Projektleitung >>",
+      "color": "#ecfc46",
+      "position": 139,
+      "members": [
+        {
+          "id": "1350844857501093962",
+          "name": "FFRP ✘ Stv. PL ✘   Simona💰💸",
+          "avatar": "https://cdn.discordapp.com/avatars/1350844857501093962/3fd0346e413376365b18fa228736104c.png?size=128"
+        },
+        {
+          "id": "1416473656791531603",
+          "name": "FFRP ✘ Stv. PL ✘   シ Aurel",
+          "avatar": "https://cdn.discordapp.com/avatars/1416473656791531603/031d61c4eec29fa40cbbbd45a2025df8.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1532053566389227683",
+      "name": "<< [💼] FFRP ✘ Verwaltung >>",
+      "color": "#9e6bff",
+      "position": 137,
+      "members": [
+        {
+          "id": "1141047594462760990",
+          "name": "FFRP ✘ Verwaltung ✘  Fabian",
+          "avatar": "https://cdn.discordapp.com/avatars/1141047594462760990/6c1410e3a087dee5a2355e8205aaf354.png?size=128"
+        },
+        {
+          "id": "1130948993296367689",
+          "name": "FFRP ✘ Verwaltung ✘  Seany",
+          "avatar": "https://cdn.discordapp.com/avatars/1130948993296367689/c02b049dfdaf0e26847f7f3f0ff41cd3.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1532054725275418705",
+      "name": "<< [💼] FFRP ✘ Stv. Verwaltung >>",
+      "color": "#9e6bff",
+      "position": 136,
+      "members": [
+        {
+          "id": "1423631992330911922",
+          "name": "FFRP ✘ Stv.Verwaltung ✘  💫《| Lér",
+          "avatar": "https://cdn.discordapp.com/avatars/1423631992330911922/d179bf9d9d9e6e721e51b8944224ff4d.png?size=128"
+        },
+        {
+          "id": "1405897726323068978",
+          "name": "FFRP ✘ Stv.Verwaltung ✘  Lucky",
+          "avatar": "https://cdn.discordapp.com/avatars/1405897726323068978/15654b174897d09469333b89311b62d0.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1532052870340415558",
+      "name": "<< [👨‍💼] FFRP ✘ Leitender Manager >>",
+      "color": "#369876",
+      "position": 135,
+      "members": [
+        {
+          "id": "1405831622850510908",
+          "name": "FFRP ✘ LTD.Mgmt ✘  Collin_Bru",
+          "avatar": "https://cdn.discordapp.com/avatars/1405831622850510908/1dd34e458bbbcbe2c20819f58f578b41.png?size=128"
+        },
+        {
+          "id": "1002906930894872666",
+          "name": "FFRP ✘ LTD.Mgmt ✘  EAZ | Neopren",
+          "avatar": "https://cdn.discordapp.com/avatars/1002906930894872666/f0719f5e9082e54d448ccfd7a09a5776.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067702016839781",
+      "name": "<< [👨‍💼] FFRP ✘ Manager >>",
+      "color": "#369876",
+      "position": 134,
+      "members": [
+        {
+          "id": "1318194149815746572",
+          "name": "FFRP ✘ Manager ✘   🇩🇪 XDavidx",
+          "avatar": "https://cdn.discordapp.com/avatars/1318194149815746572/9c934e85cda190c88edcd1226ef0330a.png?size=128"
+        },
+        {
+          "id": "1510367050567258174",
+          "name": "FFRP ✘ Manager ✘   Werlix",
+          "avatar": "https://cdn.discordapp.com/avatars/1510367050567258174/9b75be79c2da082c203e3008e1430377.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067703560208474",
+      "name": "<< [👨‍💼] FFRP ✘ Stv. Manager >>",
+      "color": "#369876",
+      "position": 133,
+      "members": [
+        {
+          "id": "1056038833893933106",
+          "name": "FFRP ✘ Stv Manager ✘    Justin",
+          "avatar": "https://cdn.discordapp.com/avatars/1056038833893933106/41c7fb22a259ec2030502b0cf82dcd8c.png?size=128"
+        },
+        {
+          "id": "1269732717369491490",
+          "name": "FFRP ✘ Stv Manager ✘    𝐙𝐨𝐬𝐭‘𝐲𝐮",
+          "avatar": "https://cdn.discordapp.com/avatars/1269732717369491490/472fc616a3f7676aeb12d6bbee7980e5.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067712167055461",
+      "name": "<< [ 📋 ] FFRP ✘ Head Teamleitung >>",
+      "color": "#369876",
+      "position": 132,
+      "members": [
+        {
+          "id": "1273680454125359259",
+          "name": "FFRP ✘ Head TL ✘   Eligella",
+          "avatar": "https://cdn.discordapp.com/avatars/1273680454125359259/5a0973b7a3e6da361eccc0605fcffe28.png?size=128"
+        },
+        {
+          "id": "1500478374655692870",
+          "name": "FFRP ✘ Head TL ✘   Leon009210",
+          "avatar": "https://cdn.discordapp.com/avatars/1500478374655692870/49c242c6b29c1b988999da7e5b84050c.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067713450381312",
+      "name": "<< [ 📋 ] FFRP ✘ Teamleitung >>",
+      "color": "#369876",
+      "position": 131,
+      "members": [
+        {
+          "id": "1014510241225900052",
+          "name": "FFRP ✘ TL ✘   Benni379",
+          "avatar": "https://cdn.discordapp.com/avatars/1014510241225900052/c88e4ac22db750be16de6f1b99db5850.png?size=128"
+        },
+        {
+          "id": "1435014599094177946",
+          "name": "FFRP ✘ TL ✘   Livay",
+          "avatar": "https://cdn.discordapp.com/avatars/1435014599094177946/c6089fdc797e037c194332fe141df8ff.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067714196967627",
+      "name": "<< [ 📋 ] FFRP ✘ Stv. Teamleitung >>",
+      "color": "#369876",
+      "position": 130,
+      "members": []
+    },
+    {
+      "id": "1530702428524122152",
+      "name": "<< [ 👨‍🏫 ] FFRP ✘ Ausbilderleitung >>",
+      "color": "#369876",
+      "position": 129,
+      "members": []
+    },
+    {
+      "id": "1520067722942222446",
+      "name": "<< [ 👨‍🏫 ] FFRP ✘ Ausbilder >>",
+      "color": "#369876",
+      "position": 127,
+      "members": [
+        {
+          "id": "1268139609381146735",
+          "name": "FFRP ✘ AUS ✘   Menjel",
+          "avatar": "https://cdn.discordapp.com/avatars/1268139609381146735/898ec2325424576d98d82f17cc308172.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067720664584263",
+      "name": "<< [ 📲 ] FFRP ✘ Social Media Leitung >>",
+      "color": "#dadada",
+      "position": 126,
+      "members": [
+        {
+          "id": "1056038833893933106",
+          "name": "FFRP ✘ Stv Manager ✘    Justin",
+          "avatar": "https://cdn.discordapp.com/avatars/1056038833893933106/41c7fb22a259ec2030502b0cf82dcd8c.png?size=128"
+        },
+        {
+          "id": "1392460381405839360",
+          "name": "FFRP ✘ Stv Owner ✘   EliasOG06",
+          "avatar": "https://cdn.discordapp.com/avatars/1392460381405839360/f3b3ef2674c97b5a79fb189fe04dbd8c.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067721671344301",
+      "name": "<< [ 🥳  ] FFRP ✘ Event Manager >>",
+      "color": "#369876",
+      "position": 124,
+      "members": []
+    },
+    {
+      "id": "1520067723894198323",
+      "name": "<< [ 🏠 ] FFRP ✘ Fraktions Leitung >>",
+      "color": "#907575",
+      "position": 123,
+      "members": [
+        {
+          "id": "1392804402112237660",
+          "name": "FFRP ✘ Inhaber ✘   Luca ヅ",
+          "avatar": "https://cdn.discordapp.com/guilds/1509593250359541770/users/1392804402112237660/avatars/0b1451b17612a02fab5640e35c16e2a4.png?size=128"
+        },
+        {
+          "id": "1489698789970284627",
+          "name": "FFRP ✘ PL ✘   Marlon",
+          "avatar": "https://cdn.discordapp.com/avatars/1489698789970284627/7aadb79b2f23cef0c6f95196db8d70ba.png?size=128"
+        },
+        {
+          "id": "1056038833893933106",
+          "name": "FFRP ✘ Stv Manager ✘    Justin",
+          "avatar": "https://cdn.discordapp.com/avatars/1056038833893933106/41c7fb22a259ec2030502b0cf82dcd8c.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1523809686481014844",
+      "name": "<< [ 🏠 ] FFRP ✘ Fraktions Verwaltung",
+      "color": "#907575",
+      "position": 122,
+      "members": []
+    },
+    {
+      "id": "1520845197569953995",
+      "name": "<< [ ⚙️ ] FFRP Lead Admin >>",
+      "color": "#b2f9ff",
+      "position": 118,
+      "members": [
+        {
+          "id": "1501202438051332117",
+          "name": "FFRP ✘ Lead Admin ✘ Felixjoel_16",
+          "avatar": "https://cdn.discordapp.com/avatars/1501202438051332117/ac12bb303af106e154a98e26904d75c1.png?size=128"
+        },
+        {
+          "id": "1375137492608749743",
+          "name": "FFRP ✘ Lead Admin ✘ Freakz_44",
+          "avatar": "https://cdn.discordapp.com/avatars/1375137492608749743/b7fa32bf4ad60b10965aebf2369fe010.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067729422548992",
+      "name": "<< [ ⚙️ ] FFRP ✘ Head Admin >>",
+      "color": "#b2f9ff",
+      "position": 117,
+      "members": []
+    },
+    {
+      "id": "1520847783555235850",
+      "name": "<< [ ⚙️ ] FFRP ✘ Super Admin",
+      "color": "#b2f9ff",
+      "position": 116,
+      "members": [
+        {
+          "id": "1506206377448706048",
+          "name": "FFRP ✘ Super Admin ✘ Julia",
+          "avatar": "https://cdn.discordapp.com/avatars/1506206377448706048/0a9af56660c07b2b183981fcd774ca20.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067730529849426",
+      "name": "<< [ ⚙️ ] FFRP ✘ Sr. Admin >>",
+      "color": "#b2f9ff",
+      "position": 115,
+      "members": [
+        {
+          "id": "1396845507568996403",
+          "name": "FFRP ✘ Sr-Admin ✘  Leo",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/1.png"
+        }
+      ]
+    },
+    {
+      "id": "1520067731804782732",
+      "name": "<< [ ⚙️ ] FFRP ✘ Admin >>",
+      "color": "#b2f9ff",
+      "position": 114,
+      "members": [
+        {
+          "id": "1492701916273184989",
+          "name": "FFRP ✘ Admin ✘  Emir",
+          "avatar": "https://cdn.discordapp.com/avatars/1492701916273184989/3d54cb576f4397bb5026c7e3ee382c03.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067732794507406",
+      "name": "<< [ ⚙️ ] FFRP ✘ Jr. Admin >>",
+      "color": "#b2f9ff",
+      "position": 113,
+      "members": []
+    },
+    {
+      "id": "1520845780876005528",
+      "name": "<< [ 👨‍💻 ] FFRP ✘ Lead Mod",
+      "color": "#1d51e2",
+      "position": 111,
+      "members": [
+        {
+          "id": "1412816706489024582",
+          "name": "FFRP ✘ Lead Mod ✘ 40.Mert",
+          "avatar": "https://cdn.discordapp.com/avatars/1412816706489024582/796664dd9cf0be99f217b61c2cc5b85b.png?size=128"
+        },
+        {
+          "id": "1416126797426200576",
+          "name": "FFRP ✘ Lead Mod ✘ Jony124",
+          "avatar": "https://cdn.discordapp.com/avatars/1416126797426200576/731b4569648c57e03644f6709e3a841e.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067734845784209",
+      "name": "<< [ 👨‍💻 ] FFRP ✘ Head Moderator >>",
+      "color": "#1d51e2",
+      "position": 110,
+      "members": []
+    },
+    {
+      "id": "1520067736334500050",
+      "name": "<< [ 👨‍💻 ] FFRP ✘ Sr. Moderator >>",
+      "color": "#1d51e2",
+      "position": 109,
+      "members": [
+        {
+          "id": "1091813538328236036",
+          "name": "FFRP ✘ Sr-Mod ✘ Klausi",
+          "avatar": "https://cdn.discordapp.com/avatars/1091813538328236036/3979acb6aab4eae93f56682475c321a1.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067737664356473",
+      "name": "<< [ 👨‍💻 ] FFRP ✘ Moderator >>",
+      "color": "#1d51e2",
+      "position": 108,
+      "members": [
+        {
+          "id": "1453746781639802921",
+          "name": "FFRP ✘ Mod ✘ ~Nova~",
+          "avatar": "https://cdn.discordapp.com/avatars/1453746781639802921/5461d169970a99d10f6b2e3d93b5b254.png?size=128"
+        },
+        {
+          "id": "1502423278881476615",
+          "name": "FFRP ✘ Mod ✘ KIWI777",
+          "avatar": "https://cdn.discordapp.com/avatars/1502423278881476615/38cc7e76284e51a7a5ce0a2fbb1d8a83.png?size=128"
+        },
+        {
+          "id": "1435361119463145575",
+          "name": "FFRP ✘ Mod ✘ Youssef",
+          "avatar": "https://cdn.discordapp.com/avatars/1435361119463145575/9108a534c5a214d31c8b3024671b6404.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067738650017873",
+      "name": "<< [ 👨‍💻] FFRP ✘ Jr. Moderator >>",
+      "color": "#1d51e2",
+      "position": 107,
+      "members": []
+    },
+    {
+      "id": "1521600785597726951",
+      "name": "<< [ 👨‍💻] FFRP ✘ Test Mod",
+      "color": "#1d51e2",
+      "position": 106,
+      "members": [
+        {
+          "id": "1268139609381146735",
+          "name": "FFRP ✘ AUS ✘   Menjel",
+          "avatar": "https://cdn.discordapp.com/avatars/1268139609381146735/898ec2325424576d98d82f17cc308172.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520845203265814711",
+      "name": "<< [ 📝] FFRP  ✘ Lead Supporter",
+      "color": "#cf29ff",
+      "position": 104,
+      "members": [
+        {
+          "id": "1107053299988975769",
+          "name": "FFRP ✘ Lead Sup ✘ ! PenguinPq",
+          "avatar": "https://cdn.discordapp.com/avatars/1107053299988975769/0c1e9028fd9a77fb302e229469f250b6.png?size=128"
+        },
+        {
+          "id": "966976312956813323",
+          "name": "FFRP ✘ Lead Sup ✘ GX NOAHシ",
+          "avatar": "https://cdn.discordapp.com/avatars/966976312956813323/f7071650bd7cb0392b822f5a3e79398a.png?size=128"
+        },
+        {
+          "id": "1203262231463338018",
+          "name": "FFRP ✘ Lead Sup ✘ Max",
+          "avatar": "https://cdn.discordapp.com/avatars/1203262231463338018/7451737d8e6224a160687c4533db0d44.png?size=128"
+        },
+        {
+          "id": "1391475188117278943",
+          "name": "FFRP ✘ Lead Sup ✘ Tim gioh",
+          "avatar": "https://cdn.discordapp.com/avatars/1391475188117278943/895e0a46e793b45c36318a44b6957953.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067740738785471",
+      "name": "<< [ 📝] FFRP ✘ Head Supporter >>",
+      "color": "#cf29f5",
+      "position": 103,
+      "members": [
+        {
+          "id": "1359508118551138544",
+          "name": "FFRP ✘ H-Sup ✘ Leon",
+          "avatar": "https://cdn.discordapp.com/avatars/1359508118551138544/17be8332a515624e216725420366d89a.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067741996941333",
+      "name": "<< [ 📝] FFRP ✘ Sr. Supporter >>",
+      "color": "#cf29f5",
+      "position": 102,
+      "members": [
+        {
+          "id": "1471501165643567197",
+          "name": "FFRP ✘ Sr-Sup ✘ Sprudelwasser_14",
+          "avatar": "https://cdn.discordapp.com/avatars/1471501165643567197/ed7c525d2334a3bffa0d94131d0804c5.png?size=128"
+        },
+        {
+          "id": "1532497954441658408",
+          "name": "FFRP ✘ Sr-Sup ✘ Права",
+          "avatar": "https://cdn.discordapp.com/avatars/1532497954441658408/ca007c7c6220b2413e96ace56757fc35.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067743108436038",
+      "name": "<< [ 📝] FFRP ✘ Supporter >>",
+      "color": "#cf29f5",
+      "position": 101,
+      "members": [
+        {
+          "id": "1105480281810554881",
+          "name": "FFRP ✘ Sup ✘ 123_TD",
+          "avatar": "https://cdn.discordapp.com/avatars/1105480281810554881/1fb3b60e8be3b6fa5c11a9a9940f7de2.png?size=128"
+        },
+        {
+          "id": "1464964233736487049",
+          "name": "FFRP ✘ Sup ✘ cat",
+          "avatar": "https://cdn.discordapp.com/avatars/1464964233736487049/3247adeb37a529faae518d98a2116fa7.png?size=128"
+        },
+        {
+          "id": "1120706530577223731",
+          "name": "FFRP ✘ Sup ✘ Jackwhite4444",
+          "avatar": "https://cdn.discordapp.com/avatars/1120706530577223731/ef53581bf9bfdeefdc5bc304530538d7.png?size=128"
+        },
+        {
+          "id": "1372301305275613297",
+          "name": "FFRP ✘ Sup ✘ 𝐿𝑒𝓎𝓈𝒸𝑒𝓇𝓎",
+          "avatar": "https://cdn.discordapp.com/avatars/1372301305275613297/9fe4871a0aac2a13f5648613339ffc92.png?size=128"
+        },
+        {
+          "id": "1478802676501184532",
+          "name": "FFRP ✘ Sup ✘ LucaX_X",
+          "avatar": "https://cdn.discordapp.com/avatars/1478802676501184532/e3045baa42742dc1ce8a936b316d2cac.png?size=128"
+        }
+      ]
+    },
+    {
+      "id": "1520067744807129119",
+      "name": "<< [ 📝] FFRP ✘ Test Supporter >>",
+      "color": "#cf29f5",
+      "position": 100,
+      "members": [
+        {
+          "id": "746861653374664774",
+          "name": "FFRP ✘ T-Sup ✘ Admiral_Akbar_081",
+          "avatar": "https://cdn.discordapp.com/avatars/746861653374664774/227b9d3a46762d12d7a16035deea0e74.png?size=128"
+        },
+        {
+          "id": "858365720706678824",
+          "name": "FFRP ✘ T-Sup ✘ Foraja",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/4.png"
+        },
+        {
+          "id": "1388599416746807416",
+          "name": "FFRP ✘ T-Sup ✘ Lennox",
+          "avatar": "https://cdn.discordapp.com/avatars/1388599416746807416/26b87c35b3df7f18f48daebc20660811.png?size=128"
+        },
+        {
+          "id": "1145998697277177948",
+          "name": "FFRP ✘ T-Sup ✘ 𝕃𝕠𝕣𝕖𝕟𝕫",
+          "avatar": "https://cdn.discordapp.com/avatars/1145998697277177948/504fd12925f8015f6254deb283dcc617.png?size=128"
+        },
+        {
+          "id": "1517917921798520833",
+          "name": "FFRP ✘ T-Sup ✘ Moritz",
+          "avatar": "https://cdn.discordapp.com/avatars/1517917921798520833/4754f17e422aad2148031ec6741bd645.png?size=128"
+        },
+        {
+          "id": "1514350199794040852",
+          "name": "FFRP ✘ T-Sup ✘ Noah",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/5.png"
+        }
+      ]
+    }
+  ]
+}

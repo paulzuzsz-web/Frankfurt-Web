@@ -1,0 +1,6 @@
+# Bot-Token - darf niemals hochgeladen werden
+.env
+
+node_modules/
+.idea/
+.netlify/

@@ -23,10 +23,10 @@
   },
 
   "people": [
-    { "name": "Ben", "role": "-", "id": "", "text": "." },
-    { "name": "Paschi", "role": "-", "id": "", "text": "." },
-    { "name": "Tim", "role": "-", "id": "", "text": "." },
-    { "name": "Luca", "role": "-", "id": "", "text": "." }
+    { "name": "Ben", "role": "Inhaber", "id": "1142886329311559792", "text": "Er ist der warum alles Bockt" },
+    { "name": "Paschi", "role": "Founder", "id": "1243513892592685119", "text": " Ist ein Guten und zuverlässiger Founder " },
+    { "name": "Tim", "role": "Founder", "id": "1531427531549577380", "text": "Macht alles bringt die benötigte Stimmung " },
+    { "name": "Luca", "role": "Inhaber", "id": "1392804402112237660", "text": "Is nett Freundlich" }
   ],
 
   "team": {
@@ -44,7 +44,8 @@
       { "id": "1520067696543273160", "name": "Direktor" },
       { "id": "1520846585209290752", "name": "Stv. Direktor" },
       { "id": "1520067697457762404", "name": "Serverleitung" },
-      { "id": "1520067699219239055", "name": "Stv. Serverleitung / Projektleitung" },
+      { "id": "1520067697889640539", "name": "Stv. Serverleitung" },
+      { "id": "1520067699219239055", "name": "Projektleitung" },
       { "id": "1520067700645171260", "name": "Stv. Projektleitung" },
       { "id": "1532053566389227683", "name": "Verwaltung" },
       { "id": "1532054725275418705", "name": "Stv. Verwaltung" },
